@@ -43,6 +43,10 @@ The dataset contains applicant information such as:
 - Employer Category
 - Loan Approval Status
 
+
+
+The dataset is not included in this repository due to size or licensing restrictions.
+
 ---
 
 ## 🛠 Technologies Used
